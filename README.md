@@ -45,11 +45,11 @@ Key Analysis**
 - Post-pandemic, India demonstrated stronger recovery in GDP growth compared to China.
 - Despite higher recent growth in India, China continues to lead substantially in GDP per capita.
 
-** Tableau Dashboard**
-Interactive visualisations are available here:  
+**Tableau Dashboard**
+Interactive visualisations of the project are available here
 https://public.tableau.com/app/profile/shashi.kulkarni/viz/Book3_17701455165750/Dashboard32?publish=yes
 
-** Conclusion**
+**Conclusion**
 The analysis highlights structural differences between the Indian and Chinese economies. While China benefited from export-led and investment-driven growth during the early 2000s, India’s growth has been more consumption-driven and volatile. The post-COVID period suggests relative resilience in India’s growth momentum, although China continues to dominate in terms of economic scale and income levels.
 
 
